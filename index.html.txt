@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Förderverein des Kindergartens Kemnitzer Straße e.V.</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      background-color: #f9f9f6;
+      color: #333;
+    }
+
+    header {
+      background-color: #7bb661;
+      color: white;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 0.8rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #558b2f;
+      border-bottom: 2px solid #dbead0;
+      padding-bottom: 0.3rem;
+    }
+
+    .projects ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .projects li::before {
+      content: "🌱 ";
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #7bb661;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .button:hover {
+      background-color: #689f4e;
+    }
+
+    footer {
+      background-color: #f0f0ee;
+      color: #555;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+      section {
+        margin: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Förderverein des Kindergartens Kemnitzer Straße e.V.</h1>
+    <nav>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#spenden">Spenden</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section id="ueber-uns">
+    <h2>Über uns</h2>
+    <p>
+      Wir, der Förderverein des Kindergartens Kemnitzer Straße e.V., unterstützen die Kita Eichenhof mit Herz und Engagement.  
+      Durch Spenden, Aktionen und Projekte ermöglichen wir Anschaffungen, Feste und Ausflüge, die das Kita-Leben noch bunter machen.
+    </p>
+  </section>
+
+  <section id="projekte" class="projects">
+    <h2>Unsere Projekte</h2>
+    <ul>
+      <li>Neue Spielgeräte und Ausstattung für die Kita</li>
+      <li>Unterstützung von Ausflügen und besonderen Aktionen</li>
+      <li>Organisation von Kindergartenfesten und Veranstaltungen</li>
+    </ul>
+  </section>
+
+  <section id="spenden">
+    <h2>Spenden</h2>
+    <p>
+      Ihre Spende hilft uns, den Kindern besondere Erlebnisse und eine fröhliche, kreative Umgebung zu ermöglichen.  
+      Jede Unterstützung – ob groß oder klein – trägt dazu bei, Projekte und Wünsche Wirklichkeit werden zu lassen.
+    </p>
+    <p>
+      <strong>Spendenkonto:</strong><br>
+      (Bankverbindung folgt in Kürze)
+    </p>
+    <a href="#" class="button">Jetzt spenden</a>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt & Vorstand</h2>
+    <p>
